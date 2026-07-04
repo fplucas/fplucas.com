@@ -6,63 +6,84 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Lucas Ferreira | Software Developer</title>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
+
     <header>
-        <div class="vertical-text">ルーカス</div>
-        <div class="header-content">
-            <h1>Lucas Ferreira</h1>
-            <p>System Administrator & Aspiring Full-Stack Developer</p>
+        <div class="hero">
+            <img src="assets/img/lucas.png" alt="Lucas Ferreira" class="avatar" />
+            <div class="hero-text">
+                <h1 class="hero-title">Lucas Ferreira</h1>
+                <p class="hero-subtitle">System Administrator &amp; Aspiring Full-Stack Developer</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                    <a href="#about" class="btn btn-outline">About Me</a>
+                </div>
+            </div>
+            <span class="hero-kana">ルーカス</span>
         </div>
     </header>
 
-    <nav>
-        <a href="#about">About Me</a>
+    <nav id="navbar">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
     </nav>
 
-    <section id="about">
-        <img src="assets/img/lucas.png" id="avatar" alt="Avatar">
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="card">
+                <p>Hey there! I'm Lucas, a Brazilian-Portuguese currently living in Galway, Ireland</p>
+                <p>I am someone who loves creating, whether it's a nicely seared steak, a custom Linux desktop, or a new workout routine.</p>
+                <p>Before diving again into tech and digital tinkering, I spent some time working as a chef, where I developed a deep love for cooking (and a high tolerance for heat!). These days, you'll find me experimenting with new tools, customizing my OS (just for the fun of it), or getting lost in the world of video games, especially those with a strong Japanese influence.</p>
+                <p>I've long been fascinated by Japanese culture, from its food and traditions to its art, design, and philosophy. That curiosity inspires a lot of what I do and explore, both online and offline.</p>
+                <p>When I'm not in front of a screen, I'm probably at the gym. I'm all about balance, be it balancing flavors on a plate or balancing life with a solid deadlift.</p>
+                <p>I'm always curious, always building, and always up for trying something new.</p>
+            </div>
+        </section>
 
-        <h2>About Me</h2>
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="card-grid">
+                <a href="https://github.com/fplucas/dotfiles" target="_blank" class="card project-card">
+                    <div class="card-icon">🛠</div>
+                    <h3>dotfiles</h3>
+                    <p>My Linux dotfiles and system setup.</p>
+                </a>
+                <div class="card project-card">
+                    <div class="card-icon">🌐</div>
+                    <h3>fplucas.com</h3>
+                    <p>This very site, built from scratch.</p>
+                </div>
+                <div class="card project-card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Next Project</h3>
+                    <p>Something new is cooking.</p>
+                </div>
+            </div>
+        </section>
 
-        <p>Hey there! I'm Lucas, a Brazilian-Portuguese currently living in Galway, Ireland</p>
-
-        <p>I am someone who loves creating, whether it's a nicely seared steak, a custom Linux desktop, or a
-            new workout routine.</p>
-
-        <p>Before diving again into tech and digital tinkering, I spent some time working as a chef, where I developed a
-            deep love for cooking (and a high tolerance for heat!). These days, you’ll find me experimenting with new
-            tools, customizing my OS (just for the fun of it), or getting lost in the world of video games, especially
-            those with a strong Japanese influence.</p>
-
-        <p>I’ve long been fascinated by Japanese culture, from its food and traditions to its art, design, and
-            philosophy. That curiosity inspires a lot of what I do and explore, both online and offline.</p>
-
-        <p>When I’m not in front of a screen, I’m probably at the gym. I’m all about balance, being it balancing flavors
-            on a plate or balancing life with a solid deadlift.</p>
-
-        <p>I'm always curious, always building, and always up for trying something new.</p>
-
-    </section>
-
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Let’s build something awesome together.</p>
-        <p>📌 Galway, Ireland</p>
-        <p>📧 <a href="mailto:ferreiraplucas@gmail.com">ferreiraplucas@gmail.com</a></p>
-        <p>🔗
-            <a href="https://linkedin.com/in/fplucas" target="_blank">LinkedIn</a>
-            |
-            <a href="https://github.com/fplucas" target="_blank">GitHub</a>
-        </p>
-    </section>
+        <section id="contact">
+            <h2>Get in Touch</h2>
+            <div class="card contact-card">
+                <p>Let's build something awesome together.</p>
+                <p class="contact-item">📍 Galway, Ireland</p>
+                <p class="contact-item">📧 <a href="mailto:ferreiraplucas@gmail.com">ferreiraplucas@gmail.com</a></p>
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/fplucas" target="_blank" class="btn btn-primary">LinkedIn</a>
+                    <a href="https://github.com/fplucas" target="_blank" class="btn btn-primary">GitHub</a>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <footer>
-        <p>&copy; 2025 Lucas Ferreira. All rights reserved.</p>
+        <p>&copy; 2026 Lucas Ferreira. All rights reserved.</p>
     </footer>
+
 </body>
 
 </html>
