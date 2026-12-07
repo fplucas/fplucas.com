@@ -1,89 +1,196 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lucas Ferreira | Software Developer</title>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lucas Ferreira | System Administrator, Reliability and Infrastructure as Code</title>
+<meta name="description" content="System administrator focused on reliability and infrastructure as code. Terraform, Ansible, Prometheus, Grafana, PagerDuty.">
+<link rel="canonical" href="https://fplucas.com/">
+<link rel="icon" href="/favicon.ico">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fplucas.com/">
+<meta property="og:title" content="Lucas Ferreira | System Administrator">
+<meta property="og:description" content="System administrator focused on reliability and infrastructure as code. Terraform, Ansible, Prometheus, Grafana, PagerDuty.">
+<meta property="og:image" content="https://fplucas.com/assets/img/lucas-og.jpg">
+<meta property="og:image:width" content="550">
+<meta property="og:image:height" content="550">
+<meta property="og:image:alt" content="Illustrated portrait of Lucas Ferreira">
+<meta name="twitter:card" content="summary">
+
+<link rel="preload" href="assets/fonts/zen-kaku-gothic-new-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/shippori-mincho-b1-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>
+  // Apply a saved theme before first paint to avoid a flash of the wrong colours.
+  try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
 </head>
-
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a href="#experience">Experience</a>
+    <a href="#homelab">Homelab</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" hidden><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
+  </nav>
 
-    <header>
-        <div class="hero">
-            <img src="assets/img/lucas.png" alt="Lucas Ferreira" class="avatar" />
-            <div class="hero-text">
-                <h1 class="hero-title">Lucas Ferreira</h1>
-                <p class="hero-subtitle">System Administrator &amp; Aspiring Full-Stack Developer</p>
-                <div class="hero-actions">
-                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
-                    <a href="#about" class="btn btn-outline">About Me</a>
-                </div>
-            </div>
-            <span class="hero-kana">ルーカス</span>
+  <main id="main">
+    <header class="hero">
+      <div>
+        <h1>Lucas Ferreira</h1>
+        <p class="role">System administrator focused on reliability and infrastructure as code</p>
+        <p>I run infrastructure at CyberSentriq with Terraform, Ansible, Prometheus, Grafana and PagerDuty, and I keep a homelab on the side because I like breaking things where it doesn't page anyone.</p>
+        <div class="actions">
+          <a class="btn primary" href="#homelab">See the homelab</a>
         </div>
+      </div>
+      <img class="portrait" src="assets/img/lucas.webp" width="320" height="320" alt="Illustrated portrait of Lucas Ferreira">
     </header>
 
-    <nav id="navbar">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="body">
+        <div class="job">
+          <!-- TODO: add one or two measurable outcomes -->
+          <h3>System Administrator, <a href="https://www.cybersentriq.com/">CyberSentriq</a></h3>
+          <p class="meta">Nov 2025 to present, Galway. Joined in Sep 2025 as a Technical Support Engineer.</p>
+          <ul class="plain">
+            <li>Manage infrastructure as code with Terraform and Ansible.</li>
+            <li>Build monitoring and alerting with Prometheus and Grafana.</li>
+            <li>Respond to incidents and on-call alerts through PagerDuty.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <h3>Technical Support Engineer, TitanHQ</h3>
+          <p class="meta">Sep 2022 to Sep 2025, Galway. Level 2 from Aug 2023.</p>
+          <ul class="plain">
+            <li>Wrote and maintained Python migration scripts against REST APIs.</li>
+            <li>Automated work on EC2, Route 53 and S3 with the AWS SDK, and built and maintained EC2 servers and S3 buckets.</li>
+            <li>Monitored availability, latency and capacity of the company's AWS infrastructure every day.</li>
+            <li>Replaced repetitive manual tasks with shell scripts and scheduled jobs.</li>
+            <li>Handled escalated cases, worked with developers on the bugs behind them, and trained Level 1 agents.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <h3>Kitchens in Galway</h3>
+          <p class="meta">Jul 2019 to Sep 2022. Kitchen assistant at The Cellar Bar, then chef and sous chef at Magnettis.</p>
+        </div>
+        <div class="job">
+          <h3>Customer Support Engineer, Formsoft</h3>
+          <p class="meta">Jan 2013 to Mar 2019, São Paulo, Brazil</p>
+          <ul class="plain">
+            <li>Set up and maintained GNU/Linux and Windows servers.</li>
+            <li>Built and hosted the company website, and added features to its ERP.</li>
+            <li>Troubleshot customer issues, wrote custom reports and tested new releases.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-    <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <div class="card">
-                <p>Hey there! I'm Lucas, a Brazilian-Portuguese currently living in Galway, Ireland</p>
-                <p>I am someone who loves creating, whether it's a nicely seared steak, a custom Linux desktop, or a new workout routine.</p>
-                <p>Before diving again into tech and digital tinkering, I spent some time working as a chef, where I developed a deep love for cooking (and a high tolerance for heat!). These days, you'll find me experimenting with new tools, customizing my OS (just for the fun of it), or getting lost in the world of video games, especially those with a strong Japanese influence.</p>
-                <p>I've long been fascinated by Japanese culture, from its food and traditions to its art, design, and philosophy. That curiosity inspires a lot of what I do and explore, both online and offline.</p>
-                <p>When I'm not in front of a screen, I'm probably at the gym. I'm all about balance, be it balancing flavors on a plate or balancing life with a solid deadlift.</p>
-                <p>I'm always curious, always building, and always up for trying something new.</p>
-            </div>
-        </section>
 
-        <section id="projects">
-            <h2>Projects</h2>
-            <div class="card-grid">
-                <a href="https://github.com/fplucas/dotfiles" target="_blank" class="card project-card">
-                    <div class="card-icon">🛠</div>
-                    <h3>dotfiles</h3>
-                    <p>My Linux dotfiles and system setup.</p>
-                </a>
-                <div class="card project-card">
-                    <div class="card-icon">🌐</div>
-                    <h3>fplucas.com</h3>
-                    <p>This very site, built from scratch.</p>
-                </div>
-                <div class="card project-card">
-                    <div class="card-icon">⚡</div>
-                    <h3>Next Project</h3>
-                    <p>Something new is cooking.</p>
-                </div>
-            </div>
-        </section>
+    <section id="homelab">
+      <h2>Homelab</h2>
+      <div class="body">
+        <h3>Self-hosted infrastructure lab</h3>
+        <p class="meta">Ubuntu Server, Docker Compose, Traefik, Prometheus, Grafana, Authentik, Tailscale, Cloudflare</p>
+        <p>One server running Docker Compose stacks (proxy, data, security, monitoring, apps), managed with a Makefile. Public access is limited to two services. Everything else is reachable only over Tailscale.</p>
 
-        <section id="contact">
-            <h2>Get in Touch</h2>
-            <div class="card contact-card">
-                <p>Let's build something awesome together.</p>
-                <p class="contact-item">📍 Galway, Ireland</p>
-                <p class="contact-item">📧 <a href="mailto:ferreiraplucas@gmail.com">ferreiraplucas@gmail.com</a></p>
-                <div class="social-links">
-                    <a href="https://linkedin.com/in/fplucas" target="_blank" class="btn btn-primary">LinkedIn</a>
-                    <a href="https://github.com/fplucas" target="_blank" class="btn btn-primary">GitHub</a>
-                </div>
-            </div>
-        </section>
-    </main>
+        <div class="paths">
+          <h4>Public path: two services exposed</h4>
+          <ol class="path">
+            <li>Internet</li><li>Cloudflare Tunnel</li><li class="core">Traefik</li><li>Immich and Authentik</li>
+          </ol>
+          <h4>Private path: everything else</h4>
+          <ol class="path">
+            <li>My devices</li><li>Tailscale</li><li>Pi-hole DNS</li><li class="core">Traefik</li><li>Gitea and internal services</li>
+          </ol>
+        </div>
 
-    <footer>
-        <p>&copy; 2026 Lucas Ferreira. All rights reserved.</p>
-    </footer>
+        <dl class="groups">
+          <div><dt>Routing and DNS</dt><dd>Traefik v3 configured through container labels, with wildcard DNS served by Pi-hole.</dd></div>
+          <div><dt>Identity and network</dt><dd>Authentik SSO in front of services. Selected containers route through a VPN with a kill-switch by sharing a network namespace.</dd></div>
+          <div><dt>Observability</dt><dd>Prometheus, Grafana, node-exporter, cAdvisor, Scrutiny for disk health and Uptime Kuma for availability.</dd></div>
+          <div><dt>Workloads</dt><dd>Postgres, Gitea, Immich, Mealie and CommaFeed.</dd></div>
+        </dl>
+        <!-- TODO: link the sanitised repo (no secrets, no media stack) -->
+        <p><a href="https://github.com/fplucas">View the code on GitHub</a></p>
+      </div>
+    </section>
 
+    <section id="education">
+      <h2>Education</h2>
+      <div class="body">
+        <dl class="groups flush">
+          <div><dt>BSc in Software Development, Atlantic Technological University</dt><dd>2025 to 2026, First Class Honours</dd></div>
+          <div><dt>Bachelor's degree in Business, Galway Business School</dt><dd>2020 to 2021, completed in one year with credit from a previous diploma</dd></div>
+          <div><dt>Bachelor's degree in Information Systems, UNISUZ (Brazil)</dt><dd>2014 to 2018</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="body">
+        <dl class="groups flush">
+          <div><dt>Infrastructure as code</dt><dd>Terraform, Ansible, Docker Compose, Make</dd></div>
+          <div><dt>Observability and incident response</dt><dd>Prometheus, Grafana, PagerDuty, Uptime Kuma</dd></div>
+          <div><dt>Cloud and platforms</dt><dd>AWS (EC2, Route 53, S3), Linux (Ubuntu Server), FreeBSD, Docker</dd></div>
+          <div><dt>Networking</dt><dd>Traefik, DNS, Tailscale, Cloudflare, WireGuard</dd></div>
+          <div><dt>Scripting and programming</dt><dd>Python, shell, Go, REST APIs</dd></div>
+          <div><dt>Access and security</dt><dd>Authentik SSO, VPN routing with kill-switch, Secure Boot and firmware updates</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="body">
+        <p>I'm Brazilian-Portuguese and I've lived in Galway since 2019. I spent six years in IT in Brazil, then three years in Irish kitchens, ending up as a sous chef, before getting back into tech. A busy dinner service and an on-call page aren't that different: you fix the thing in front of you, then the next one.</p>
+        <p>Outside work I tinker with my Linux setup (Omarchy on Hyprland at the moment), break and fix things in the homelab, and go to the gym. I'm still into food in general, and I like Japanese games and design. The design part is probably why I prefer setups with fewer moving parts.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <div class="body">
+        <p>Open to SRE and platform engineering roles. Based in Galway, Ireland.</p>
+        <p>
+          <a href="mailto:ferreiraplucas@gmail.com">ferreiraplucas@gmail.com</a>
+          <a href="https://linkedin.com/in/fplucas">LinkedIn</a>
+          <a href="https://github.com/fplucas">GitHub</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Lucas Ferreira</footer>
+</div>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.querySelector(".theme-toggle");
+    var media = window.matchMedia("(prefers-color-scheme: dark)");
+    function current() { return root.dataset.theme || (media.matches ? "dark" : "light"); }
+    function label() {
+      var dark = current() === "dark";
+      var text = dark ? "Switch to light mode" : "Switch to dark mode";
+      btn.setAttribute("aria-label", text);
+      btn.title = text;
+    }
+    btn.addEventListener("click", function () {
+      var next = current() === "dark" ? "light" : "dark";
+      root.dataset.theme = next;
+      try { localStorage.setItem("theme", next); } catch (e) {}
+      label();
+    });
+    media.addEventListener("change", label);
+    label();
+    btn.hidden = false;
+  })();
+</script>
 </body>
-
 </html>
